@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aurelie</string>
+    <string name="welcome_msg">Bugün nasıl hissediyorsun?</string>
+    <string name="save_mood">Modumu Kaydet</string>
+    <string name="history_title">Geçmiş Kayıtlar</string>
+    <string name="daily_quote">Günün Motivasyonu</string>
+    <string name="notification_text">Bugünkü ruh halini kaydetmeyi unutma!</string>
+    <string name="happystr">Mutlu</string>
+    <string name="neutralstr">Nötr</string>
+    <string name="sadstr">Üzgün</string>
+    <string name="mood_history_label">Ruh Hali Geçmişi</string>
+
+    <string name="add_note_title">Not Ekle</string>
+    <string name="save_button">Kaydet</string>
+    <string name="hint_note">Notunuzu buraya yazın...</string>
+    <string name="mood_happy">Mutlu</string>
+    <string name="mood_neutral">Nötr</string>
+    <string name="mood_sad">Üzgün</string>
+
+
+    <string name="btn_save">KAYDET</string>
+
+</resources>

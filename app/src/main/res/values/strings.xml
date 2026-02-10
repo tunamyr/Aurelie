@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Aurelie</string>
+    <string name="welcome_msg">How are you feeling today?</string>
+    <string name="save_mood">Save My Mood</string>
+    <string name="history_title">Mood History</string>
+    <string name="daily_quote">Daily Motivation</string>
+    <string name="notification_text">Do not forget to record your mood today!</string>
+    <string name="happystr">Happy</string>
+    <string name="neutralstr">Neutral</string>
+    <string name="sadstr">Sad</string>
+    <string name="mood_history_label">Mood History</string>
+
+    <string name="add_note_title">Add Note</string>
+    <string name="save_button">Save</string>
+    <string name="hint_note">Write your note here...</string>
+    <string name="mood_happy">Happy</string>
+    <string name="mood_neutral">Neutral</string>
+    <string name="mood_sad">Sad</string>
+
+    <string name="btn_save">SAVE</string>
+
+</resources>
